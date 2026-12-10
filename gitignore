@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+
+# Downloaded dataset and generated results
+data/
+outputs/
+*.png
+!docs/*.png
